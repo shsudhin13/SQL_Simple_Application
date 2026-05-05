@@ -8,7 +8,7 @@ engine = db.create_engine("postgresql://user:pass@localhost/db")
 
 df = pd.read_sql("SELECT * FROM user_inputs", engine)
 
-# analysis
+# ANALYSIS
 df['input_length'] = df['input_text'].apply(len)
 
 df.groupby('category')['numeric_value'].mean()
