@@ -57,3 +57,7 @@ SELECT
 FROM user_inputs
 GROUP BY user_id
 ORDER BY engagement_score DESC;
+
+
+
+**NOTE: This is where I started. I had ai create the pipeline, went in and modified some identifiers before custom making some for a more generalized conceptual understanding.**
